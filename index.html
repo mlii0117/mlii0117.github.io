@@ -30,10 +30,13 @@
           I am a tenure-track Associate Professor at the School of Automation and Intelligent Sensing,
           Shanghai Jiao Tong University, where I work closely with
           <a href="https://irmv.sjtu.edu.cn/wanghesheng">Prof. Hesheng Wang</a>.
-          My research centers on medical world models and vision reasoning for surgical robotics, with a broader
-          interest in multimodal medical intelligence, medical multimodal generation, and visual reasoning. I have
-          led the HAI-Google Cloud Credits Grant, a Stanford Seed Grant, and an Australian GRIP project, and have
-          published in venues including IEEE TPAMI, TNNLS, TIP, CVPR, NeurIPS, ECCV, and Pattern Recognition.
+          My research centers on foundation models: how to build them, make them efficient and trustworthy, and bring
+          them into the physical and clinical world, from robots that learn from human demonstrations to world models
+          and medical AI. My current projects include an SJTU-HUJI collaboration on medical generative foundation
+          models, a Beijing Natural Science Foundation project on quantum world models, and several joint projects with
+          industry on long-horizon, compliant bimanual robotic manipulation. Previously, I led a Stanford Seed Grant, an HAI-Google
+          Cloud Credits Grant, and an Australian GRIP project. My work has appeared in venues including IEEE TPAMI,
+          TIP, TNNLS, CVPR, ICLR, and NeurIPS.
           My work is also shaped by active international collaborations with Stanford University and other institutions.
         </p>
         <p>
@@ -54,132 +57,243 @@
         <p>
           李明杰博士目前担任上海交通大学自动化与感知学院副教授（Tenure-track）、博士生导师，
           入选国家级青年人才计划及上海市海外高层次人才计划。加入上海交大前，曾于斯坦福大学担任博士后研究员。
-          研究方向聚焦医学人工智能、医学世界模型与手术机器人视觉理解，在IEEE TPAMI、TNNLS、TMI、TIP、CVPR、NeurIPS、ECCV等国际顶级期刊与会议发表高水平论文40余篇。
-          曾主持过Stanford Seed Grant，HAI-Google Cloud Credits Grant和澳大利亚GRIP项目。在TRECVID 2019 ActEV挑战中获得第一名，击败多个来自Harvard、MIT等知名国际学术机构团队。
+          研究方向聚焦基础模型（Foundation Models），涵盖机器人与具身智能基础模型、世界模型、医疗大模型，以及高效、可信的视觉与多模态学习，在IEEE TPAMI、TIP、TNNLS、CVPR、ICLR、NeurIPS等国际顶级期刊与会议发表高水平论文40余篇。
+          目前承担上海交通大学与耶路撒冷希伯来大学（SJTU-HUJI）医疗生成式基础模型合作项目、北京市自然科学基金量子世界模型项目，以及多个与企业联合的双臂长序机器人柔性操作项目，曾主持Stanford Seed Grant、HAI-Google Cloud Credits Grant和澳大利亚GRIP项目。在TRECVID 2019 ActEV挑战中获得第一名，击败多个来自Harvard、MIT等知名国际学术机构团队。
           其COV-CTR工作被澳大利亚多家媒体报道，包括澳大利亚销量最高、最具影响力的全国性英文日报The Australian。
-          长期担任Nature Machine Intelligence、Nature Communication, IEEE TPAMI，CVPR，NeurIPS等顶级期刊、会议审稿人。
+          长期担任Nature Machine Intelligence、Nature Communications、IEEE TPAMI，CVPR，NeurIPS等顶级期刊、会议审稿人。
           课题组与来自斯坦福大学、哈佛大学、Meta、Google等国际知名研究人员保持持续深入合作，可提供丰富的海外交流与访学机会。
         </p>
         <p>
           <strong><em>上海交通大学自动化与感知学院<a href="https://irmv.sjtu.edu.cn/">智能机器人与机器视觉实验室</a>自2026年暑期开始招收博士后、博士研究生和硕士研究生，
-          欢迎对医学人工智能、多模态学习、医学影像生成与理解、手术机器视觉推理等方向感兴趣的同学联系<a href="mailto:mingjie.li@sjtu.edu.cn">我</a>。</em></strong>
+          欢迎对基础模型、具身智能与机器人学习、世界模型、医疗大模型、多模态学习等方向感兴趣的同学联系<a href="mailto:mingjie.li@sjtu.edu.cn">我</a>。</em></strong>
         </p>
       </section>
 
       <section>
-        <h2>Research Interests</h2>
-        <ul>
-          <li>Medical multimodal foundation models and medical world models</li>
-          <li>Medical report generation, radiology reasoning, and clinical language-vision learning</li>
-          <li>Medical image generation, enhancement, segmentation, and representation learning</li>
-          <li>Surgical machine vision reasoning and trustworthy medical AI</li>
-        </ul>
+        <h2>Research</h2>
+        <p>
+          My research develops multimodal foundation models that learn from the many signals through which the world is
+          observed, including images, video, language, 3D and volumetric data, time series, and human motion. The
+          central question is how such heterogeneous data can be unified into models that learn from human behavior,
+          predict the dynamics of their environment, and remain reliable in safety-critical use. I pursue this question
+          primarily in robotics and medicine.
+        </p>
+        <dl class="research">
+          <dt>Embodied Foundation Models from Human Demonstration</dt>
+          <dd>Robot interaction data are costly to collect, whereas human activity is recorded at scale. We treat
+            egocentric video as a source of supervision for manipulation, recovering metric world-space hand motion
+            through occlusion and forecasting hand trajectories in dynamic scenes. Our goal is to transfer these motion priors to robot policies for
+            long-horizon bimanual manipulation and multi-agent collaboration.</dd>
+          <dt>World Models and Predictive Representation Learning</dt>
+          <dd>We study latent representations that support prediction and counterfactual reasoning: motion cues that
+            reveal hand-object dynamics, anatomical and causal priors that constrain medical image generation, and
+            quantum formulations of world modeling.</dd>
+          <dt>Generative and Multimodal Foundation Models for Medicine</dt>
+          <dd>We build generative and vision-language models across histopathology,
+            neuroimaging, and radiology, together with agents that coordinate specialist models across clinical
+            workflows. We also investigate egocentric and surgical video as a source of
+            demonstrations from which surgical robots can acquire procedural skills.</dd>
+          <dt>Efficient Visual Learning</dt>
+          <dd>Deploying large models on physical systems requires compact and data-efficient perception. We develop
+            uncertainty-aware and structure-preserving knowledge distillation, self-supervised architecture search, and
+            label-efficient methods for video segmentation and detection.</dd>
+          <dt>Safety and Alignment of Agents and Embodied Systems</dt>
+          <dd>Risks in autonomous systems often emerge over extended interaction and are not visible in any single
+            response. We work on evaluating and mitigating such risks in long-horizon agents and embodied systems, and on suppressing hallucination and providing
+            counterfactual explanations in clinical models.</dd>
+        </dl>
       </section>
 
       <section>
         <h2>News</h2>
         <ul>
+          <li><strong>2026:</strong> Our paper on egocentric hand trajectory prediction was accepted to ICLR 2027.</li>
+          <li><strong>2026:</strong> Received funding for an SJTU-HUJI (Hebrew University of Jerusalem) collaboration on medical generative foundation models.</li>
+          <li><strong>2026:</strong> Received a Beijing Natural Science Foundation grant for research on quantum world models.</li>
+          <li><strong>2026:</strong> Leading our work on several joint projects with industry in long-horizon, compliant bimanual robotic manipulation.</li>
+          <li><strong>2026:</strong> Papers accepted to IEEE TPAMI, TNNLS, TIP, TMI, and TMM, Pattern Recognition, CVPR, and CVPR Findings.</li>
           <li><strong>May 2026:</strong> Joined Shanghai Jiao Tong University as a tenure-track Associate Professor.</li>
-          <li><strong>2026:</strong> Papers accepted to IEEE TPAMI, IEEE TMI, IEEE TNLS, Pattern Recognition and CVPR Findings.</li>
-          <li><strong>2025:</strong> Presented medical imaging work at AAPM, including an oral presentation.</li>
+          <li><strong>At Stanford:</strong> Led a Stanford Seed Grant and an HAI-Google Cloud Credits Grant.</li>
         </ul>
       </section>
 
 
+      <section class="team">
+        <h2>Our Team</h2>
+        <p>The best part of this work is the people I get to do it with.</p>
+        <ul class="team-wall">
+          <li><img src="assets/team/19.jpg" alt="Anxin Guo" width="400" height="500" loading="lazy"><span>Anxin Guo</span></li>
+          <li><img src="assets/team/01.jpg" alt="Besufekad (Shuwang He)" width="400" height="500" loading="lazy"><span>Besufekad (Shuwang He)</span></li>
+          <li><img src="assets/team/13.jpg" alt="Bohan Hu" width="400" height="500" loading="lazy"><span>Bohan Hu</span></li>
+          <li><img src="assets/team/15.jpg" alt="Bohan Zhan" width="400" height="500" loading="lazy"><span>Bohan Zhan</span></li>
+          <li><img src="assets/team/10.jpg" alt="Ditao Li" width="400" height="500" loading="lazy"><span>Ditao Li</span></li>
+          <li><img src="assets/team/06.jpg" alt="Erhang Zhang" width="400" height="500" loading="lazy"><span>Erhang Zhang</span></li>
+          <li><img src="assets/team/09.jpg" alt="Hao Zhu" width="400" height="500" loading="lazy"><span>Hao Zhu</span></li>
+          <li><img src="assets/team/11.jpg" alt="Haoran Yang" width="400" height="500" loading="lazy"><span>Haoran Yang</span></li>
+          <li><img src="assets/team/17.jpg" alt="Jiabao Wei" width="400" height="500" loading="lazy"><span>Jiabao Wei</span></li>
+          <li><img src="assets/team/07.jpg" alt="Jingyuan Zhang" width="400" height="500" loading="lazy"><span>Jingyuan Zhang</span></li>
+          <li><img src="assets/team/14.jpg" alt="Junlan Dong" width="400" height="500" loading="lazy"><span>Junlan Dong</span></li>
+          <li><img src="assets/team/16.jpg" alt="Junyi Ma" width="400" height="500" loading="lazy"><span>Junyi Ma</span></li>
+          <li><img src="assets/team/18.jpg" alt="Linrui Gong" width="400" height="500" loading="lazy"><span>Linrui Gong</span></li>
+          <li><img src="assets/team/12.jpg" alt="Liyuan Wang" width="400" height="500" loading="lazy"><span>Liyuan Wang</span></li>
+          <li><img src="assets/team/20.jpg" alt="Xuanhan Tao" width="400" height="500" loading="lazy"><span>Xuanhan Tao</span></li>
+          <li><img src="assets/team/03.jpg" alt="Yixin Wu" width="400" height="500" loading="lazy"><span>Yixin Wu</span></li>
+          <li><img src="assets/team/08.jpg" alt="Yu Fang" width="400" height="500" loading="lazy"><span>Yu Fang</span></li>
+          <li><img src="assets/team/05.jpg" alt="Yunji Feng" width="400" height="500" loading="lazy"><span>Yunji Feng</span></li>
+          <li><img src="assets/team/02.jpg" alt="Zhangshuo Qi" width="400" height="500" loading="lazy"><span>Zhangshuo Qi</span></li>
+          <li><img src="assets/team/04.jpg" alt="Zixuan Tang" width="400" height="500" loading="lazy"><span>Zixuan Tang</span></li>
+        </ul>
+      </section>
+
       <section>
-        <h2>Selected Publications (* refers to equal contribution)</h2>
-        <ol class="publications">
+        <h2>Selected Publications</h2>
+        <p class="note">* Equal contribution. † Corresponding author.</p>
+        <h3>Robotics, Embodied AI, and World Models</h3>
+        <ul class="publications">
+          <li>
+            <span class="paper-title"><a href="https://arxiv.org/abs/2612.30000">Learning World Dynamics from Deblurring Discrepancy for Hand Trajectory Prediction</a>.</span>
+            Junyi Ma, Haoran Yang, Guanzhong Sun, Yuchen Xie, Erhang Zhang, Chenyang Xu, Tianchen Deng, <strong>Mingjie Li</strong>, and Hesheng Wang.
+            <em>ICLR</em>, 2027.
+          </li>
+          <li>
+            <span class="paper-title"><a href="https://arxiv.org/abs/2611.32876">MemHand: Memory-Enhanced World-Space Hand Motion Reconstruction from Egocentric Videos</a>.</span>
+            Junyi Ma, Zhangshuo Qi, Erhang Zhang, <strong>Mingjie Li</strong>, and Hesheng Wang.
+            <em>arXiv preprint arXiv:2611.32876</em>, 2026.
+          </li>
+          <li>
+            <span class="paper-title">Learning Causality-Aware Exploration with Transformers for Goal-Oriented Navigation.</span>
+            Ruoyu Wang, Tong Yu, <strong>Mingjie Li</strong>, Yuanjiang Cao, Yao Liu, and Lina Yao.
+            <em>ACM Transactions on Intelligent Systems and Technology</em>, 2026.
+          </li>
+        </ul>
+        <h3>Medical Foundation Models</h3>
+        <ul class="publications">
+          <li>
+            <span class="paper-title">A Generative Foundation Model for Multimodal Histopathology.</span>
+            Jinxi Xiang*, <strong>Mingjie Li*</strong>, Siyu Hou, Yijiang Chen, Xiangde Luo, Yuanfeng Ji, Xiang Zhou, Ehsan Adeli, Akshay Chaudhari, Curtis P Langlotz, Kilian M Pohl, Ruijiang Li.
+            <em>arXiv preprint arXiv:2604.03635</em>, (Nature Biomedical Engineering Revision) 2026.
+          </li>
+          <li>
+            <span class="paper-title"><a href="https://arxiv.org/abs/2612.01945">Same Patient, Same Disease: One Anatomy-Aware Embedding for 2D-3D Brain MRI Retrieval</a>.</span>
+            Anxin Guo, Bohan Zhan, Yu Fang, Minhui Yu, Yixin Wang, Joseph Dehoney, <strong>Mingjie Li†</strong>, Kilian M. Pohl, and Hesheng Wang.
+            <em>arXiv preprint arXiv:2612.01945</em>, 2026.
+          </li>
           <li>
             <span class="paper-title">Advancing In-Context Learning for Efficient and Stable Medical Report Generation.</span>
-            Mingjie Li*, Rui Liu*, Zeyi Shi, Mingfei Han, Lina Yao, Zhihui Li, Xiaojun Chang,
+            <strong>Mingjie Li*</strong>, Rui Liu*, Zeyi Shi, Mingfei Han, Lina Yao, Zhihui Li, Xiaojun Chang,
             Kilian M. Pohl, Md Tauhidul Islam, and Lei Xing.
             <em>IEEE Transactions on Pattern Analysis and Machine Intelligence</em>, 2026.
           </li>
           <li>
+            <span class="paper-title">BiOTPrompt: Bidirectional Optimal Transport Guided Prompting for Disease Evolution-aware Radiology Report Generation.</span>
+            Tengfei Liu, Yijian Fan, Boyue Wang, Yongli Hu, <strong>Mingjie Li</strong>, Jinghua Li, Junbin Gao, Xiaojun Chang, Zhihui Li, and Baocai Yin.
+            <em>CVPR</em>, 2026.
+          </li>
+          <li>
             <span class="paper-title">Modality-Aware and Anatomical Vector-Quantized Autoencoding for Multimodal Brain MRI.</span>
-            Mingjie Li, Edward Kim, Yue Zhao, Ehsan Adeli, and Kilian M. Pohl.
+            <strong>Mingjie Li</strong>, Edward Kim, Yue Zhao, Ehsan Adeli, and Kilian M. Pohl.
             <em>CVPR Findings</em>, 2026.
           </li>
           <li>
-            <span class="paper-title">A Generative Foundation Model for Multimodal Histopathology.</span>
-            Jinxi Xiang*, Mingjie Li*, Siyu Hou, Yijiang Chen, Xiangde Luo, Yuanfeng Ji, Xiang Zhou, Ehsan Adeli, Akshay Chaudhari, Curtis P Langlotz, Kilian M Pohl, Ruijiang Li
-            <em>arXiv preprint arXiv:2604.03635</em>, (Nature Biomedical Engineering Revision) 2026.
+            <span class="paper-title">Dynamic Graph Enhanced Contrastive Learning for Chest X-ray Report Generation.</span>
+            <strong>Mingjie Li</strong>, Bingqian Lin, Zicong Chen, Haokun Lin, Xiaodan Liang, and Xiaojun Chang.
+            <em>CVPR</em>, 2023.
           </li>
           <li>
-            <span class="paper-title">Knowledge-Guided Multi-Modality Transformer for Multi-Label Genetic Mutation Prediction.</span>
-            Gexin Huang*, Chenfei Wu*, Mingjie Li*, Xiaojun Chang, Ying Sun, Lei Xing, Xiaodan Liang, Liang Lin, Guang Yang, Shen Zhao
-            <em>Pattern Recognition</em>, 2026.
+            <span class="paper-title">Cross-modal Clinical Graph Transformer for Ophthalmic Report Generation.</span>
+            <strong>Mingjie Li</strong>, Wenjia Cai, Karin Verspoor, Shirui Pan, Xiaodan Liang, and Xiaojun Chang.
+            <em>CVPR</em>, 2022.
+          </li>
+        </ul>
+        <h3>Visual Perception and Efficient Models</h3>
+        <ul class="publications">
+          <li>
+            <span class="paper-title">Distilling Object Detectors via Monte Carlo Dropout.</span>
+            Junfei Yi, Hui Zhang, Jianxu Mao, Tengfei Liu, <strong>Mingjie Li</strong>, Sihao Lin, Hanyu Gu, Zhihui Li, Xiaojun Chang, and Yaonan Wang.
+            <em>IEEE Transactions on Pattern Analysis and Machine Intelligence</em>, 2026.
+          </li>
+          <li>
+            <span class="paper-title">CoreKD: A Context-Aware Local Region Structural Contrastive Knowledge Distillation Framework for Object Detection.</span>
+            Junfei Yi, Jianxu Mao, Yaonan Wang, Tengfei Liu, <strong>Mingjie Li</strong>, Kai Zeng, Hui Zhang, and Xiaojun Chang.
+            <em>IEEE Transactions on Neural Networks and Learning Systems</em>, 2026.
+          </li>
+          <li>
+            <span class="paper-title">Making Knowledge Distillation Open Again.</span>
+            Junfei Yi, Sihao Lin, Hui Zhang, Jianxu Mao, <strong>Mingjie Li</strong>, Hanyu Gu, Zhihui Li, Yuhui Zheng, Xiaojun Chang, and Yaonan Wang.
+            <em>IEEE Transactions on Image Processing</em>, 2026.
+          </li>
+          <li>
+            <span class="paper-title">BossNAS Family: Block-wisely Self-supervised Neural Architecture Search.</span>
+            Changlin Li, Sihao Lin, Tao Tang, Guangrun Wang, <strong>Mingjie Li</strong>, Xiaodan Liang, and Xiaojun Chang.
+            <em>IEEE Transactions on Pattern Analysis and Machine Intelligence</em>, 2025.
           </li>
           <li>
             <span class="paper-title">A Benchmark for Cycling Close Pass Detection from Video Streams.</span>
-            Mingjie Li, Ben Beck, Tharindu Rathnayake, Lingheng Meng, Zijue Chen, Akansel Cosgun, Xiaojun Chang, Dana Kulić
+            <strong>Mingjie Li</strong>, Ben Beck, Tharindu Rathnayake, Lingheng Meng, Zijue Chen, Akansel Cosgun, Xiaojun Chang, Dana Kulić.
             <em>Transportation Research Part C: Emerging Technologies</em>, 2025.
           </li>
           <li>
             <span class="paper-title">Mitigating Data Redundancy to Revitalize Transformer-based Long-Term Time Series Forecasting System.</span>
-            Mingjie Li, Rui Liu, Guangsi Shi, Mingfei Han, Changlin Li, Lina Yao, Xiaojun Chang, Ling Chen
+            <strong>Mingjie Li</strong>, Rui Liu, Guangsi Shi, Mingfei Han, Changlin Li, Lina Yao, Xiaojun Chang, Ling Chen.
             <em>ACM Transactions on Intelligent Systems and Technology</em>, 2025.
           </li>
           <li>
-            <span class="paper-title">Contrastive Learning with Counterfactual Explanations for Radiology Report Generation.</span>
-            Mingjie Li, Haokun Lin, Liang Qiu, Xiaodan Liang, Ling Chen, Abdulmotaleb Elsaddik,
-            and Xiaojun Chang.
-            <em>ECCV</em>, 2024.
+            <span class="paper-title">Progressive Frame-Proposal Mining for Weakly Supervised Video Object Detection.</span>
+            Mingfei Han, Yali Wang, <strong>Mingjie Li</strong>, Xiaojun Chang, Yi Yang, and Yu Qiao.
+            <em>IEEE Transactions on Image Processing</em>, 2024.
           </li>
           <li>
-            <span class="paper-title">In-context Learning for Zero-shot Medical Report Generation.</span>
-            Rui Liu*, Mingjie Li*, Shen Zhao, Ling Chen, Xiaojun Chang, and Lina Yao.
-            <em>ACM MM</em>, 2024.
-          </li>
-          <li>
-            <span class="paper-title">Dynamic Graph Enhanced Contrastive Learning for Chest X-ray Report Generation.</span>
-            Mingjie Li, Bingqian Lin, Zicong Chen, Haokun Lin, Xiaodan Liang, and Xiaojun Chang.
-            <em>CVPR</em>, 2023.
+            <span class="paper-title">Mask Propagation for Efficient Video Semantic Segmentation.</span>
+            Yuetian Weng, Mingfei Han, Haoyu He, <strong>Mingjie Li</strong>, Lina Yao, Xiaojun Chang, and Bohan Zhuang.
+            <em>NeurIPS</em>, 2023.
           </li>
           <li>
             <span class="paper-title">Video Pivoting Unsupervised Multi-modal Machine Translation.</span>
-            Mingjie Li, Po-Yao Huang, Xiaojun Chang, Junjie Hu, Yi Yang, Alex Hauptmann.
+            <strong>Mingjie Li</strong>, Po-Yao Huang, Xiaojun Chang, Junjie Hu, Yi Yang, Alex Hauptmann.
             <em>IEEE Transactions on Pattern Analysis and Machine Intelligence</em>, 2023.
           </li>
+        </ul>
+        <h3>Technical Reports</h3>
+        <ul class="publications">
           <li>
-            <span class="paper-title">Cross-modal Clinical Graph Transformer for Ophthalmic Report Generation.</span>
-            Mingjie Li, Wenjia Cai, Karin Verspoor, Xiaodan Liang, and Xiaojun Chang.
-            <em>CVPR</em>, 2022.
+            <span class="paper-title"><a href="https://arxiv.org/abs/2611.41434">AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks</a>.</span>
+            Dongrui Liu, Qingyu Liu, Tianyi Zhou, et al., including <strong>Mingjie Li</strong>.
+            <em>arXiv preprint arXiv:2611.41434</em>, 2026.
           </li>
           <li>
-            <span class="paper-title">FFA-IR: Towards an Explainable and Reliable Medical Report Generation Benchmark.</span>
-            Mingjie Li, Wenjia Cai, Karin Verspoor, Xiaodan Liang, Xiaojun Chang, et al.
-            <em>NeurIPS</em>, 2021.
+            <span class="paper-title"><a href="https://arxiv.org/abs/2610.27233">MMedAgent-Plus: Scaling Multimodal Medical Agents across Modalities, Tasks and Workflows</a>.</span>
+            Ruoxin Wang, Yuanting Pan, Binxu Li, et al., including <strong>Mingjie Li</strong>.
+            <em>arXiv preprint arXiv:2610.27233</em>, 2026.
           </li>
-        </ol>
+        </ul>
       </section>
 
       <section>
         <h2>Projects</h2>
         <ul class="projects">
           <li>
-            <a href="https://mupad-demo.vercel.app/">MUPAD</a>
-            <span>A Generative Foundation Model for Multimodal Histopathology.</span>
+            <a href="https://irmvlab.github.io/memhand.github.io">MemHand</a>
+            <span>World-space reconstruction of both hands from egocentric video, with memory that bridges occlusion and out-of-sight intervals.</span>
           </li>
           <li>
-            <a href="https://github.com/mlii0117/CoFE">CoFE</a>
-            <span>Counterfactual explanations for contrastive learning in chest X-ray report generation.</span>
+            <a href="https://arxiv.org/abs/2612.30000">DynamicHand</a>
+            <span>Egocentric hand trajectory prediction that learns world dynamics from motion blur.</span>
+          </li>
+          <li>
+            <a href="https://github.com/AI45Lab/AgentDoG">AgentDoG2</a>
+            <span>Open guardrail models and benchmarks for emergent risk in long-horizon agent tasks.</span>
+          </li>
+          <li>
+            <a href="https://github.com/RoxanneWAAANG/MMedAgent-Plus">MMedAgent-Plus</a>
+            <span>A medical agent that coordinates 18 specialist models across 12 tasks and 8 modalities.</span>
+          </li>
+          <li>
+            <a href="https://mupad-demo.vercel.app/">MUPAD</a>
+            <span>A generative foundation model for multimodal histopathology.</span>
           </li>
           <li>
             <a href="https://github.com/mlii0117/DCL">DCL</a>
             <span>Dynamic graph enhanced contrastive learning for chest X-ray report generation.</span>
-          </li>
-          <li>
-            <a href="https://github.com/mlii0117/GMT-for-Time-Series-Forecasting">GMT for Time Series Forecasting</a>
-            <span>A generalizable memory-driven Transformer for multivariate long sequence forecasting.</span>
-          </li>
-          <li>
-            <a href="https://github.com/mlii0117/FFA-IR">FFA-IR</a>
-            <span>An explainable and reliable benchmark for fundus fluorescein angiography report generation.</span>
-          </li>
-          <li>
-            <a href="https://github.com/mlii0117/COV-CTR">COV-CTR</a>
-            <span>A COVID-19 CT reports dataset and medical report generation project.</span>
           </li>
         </ul>
       </section>
