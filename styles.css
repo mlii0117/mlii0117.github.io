@@ -169,14 +169,16 @@ h3 {
 }
 
 .team-wall {
-  display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 20px 16px;
   margin: 20px 0 0;
   list-style: none;
 }
 
 .team-wall li {
+  width: calc((100% - 64px) / 5 - 0.1px);
   margin: 0;
   padding: 8px 8px 10px;
   background: #fff;
@@ -215,8 +217,11 @@ h3 {
   }
 
   .team-wall {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 14px 10px;
+  }
+
+  .team-wall li {
+    width: calc((100% - 20px) / 3 - 0.1px);
   }
 
   body {
